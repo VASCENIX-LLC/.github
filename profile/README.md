@@ -77,6 +77,7 @@ and research integrity guide every stage of our work.
 
 [![Website](https://img.shields.io/badge/Website-vascenix.com-B81032?style=flat-square)](https://vascenix.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-VASCENIX-B81032?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/144247352/)
+[![Crunchbase](https://img.shields.io/badge/Crunchbase-VASCENIX%20LLC-B81032?style=flat-square&logo=crunchbase&logoColor=white)](https://www.crunchbase.com/organization/vascenix-llc-f0e6)
 [![ChatGPT Agent](https://img.shields.io/badge/ChatGPT-Official%20Agent-B81032?style=flat-square)](https://chatgpt.com/b/vascenix-llc)
 [![Research Contact](https://img.shields.io/badge/Research%20Contact-research%40vascenix.com-B81032?style=flat-square)](mailto:research@vascenix.com)
 
