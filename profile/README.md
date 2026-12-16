@@ -11,63 +11,31 @@
 ## Corporate Overview
 
 VASCENIX LLC is an early-stage biomedical research technology company based
-in Calimesa, California. We design and develop scientific instrumentation,
-thermal sensing systems, and computational research software for the study
-of living tissue, with a research program grounded in established
-thermodynamics, heat transfer theory, and microvascular physiology.
-
-VASCENIX is a preclinical-stage research and development company. Nothing
-in this profile or its linked materials constitutes a clinical, diagnostic,
-regulatory, or commercial claim.
+in Calimesa, California. Circulating blood transports heat, and VASCENIX is
+investigating the relationship between the thermal behavior of tissue and
+tissue perfusion.
 
 <br>
 
-## Focus Areas
+## Development Programs
 
-<table>
-<tr>
-<td width="50%" valign="top">
+| Program | Description | Status |
+|---|---|---|
+| **VASCENIX Multimodal Thermal Vascular Sensing Platform** | Scientific software for the acquisition, visualization and analysis of experimental physiological measurements. | In Development |
+| **VASCENIX Research Studio** | A scientific data analysis platform designed to streamline physiological research, waveform analysis and experimental reporting. | In Development |
+| **VASCENIX Blood Gas Analyzer** | Scientific software designed to streamline the organization, extraction, verification and reporting of blood gas measurements. | In Development |
+| **PDTC — Perfusion Dependent Thermal Convection** | An experimental biomedical sensing technology investigating the relationship between heat transfer and tissue perfusion, with potential future applications in vascular assessment. | In Development |
 
-**Scientific Instrumentation &amp; Research Technology**
-Purpose-built hardware and research technology designed for reproducible,
-high-resolution experimental measurement.
-
-</td>
-<td width="50%" valign="top">
-
-**Thermal Sensing &amp; Tissue Characterization**
-Controlled thermal excitation and sensing methods for characterizing the
-thermal behavior of living tissue.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**Experimental Physiological Monitoring &amp; Perfusion Assessment**
-Research-stage methods for observing physiological response and
-microvascular perfusion under controlled conditions.
-
-</td>
-<td width="50%" valign="top">
-
-**Computational Research Software &amp; Data Analysis**
-Scientific software for instrumentation control, data acquisition, and
-the computational analysis of experimental physiological data.
-
-</td>
-</tr>
-</table>
+Clinical applications are potential future development objectives. PDTC has
+no established diagnostic capability, clinical validation, regulatory
+clearance, or demonstrated medical effectiveness.
 
 <br>
 
 ## Our Commitment
 
-Our research proceeds in stages, each designed to be verified before the
-next is attempted. We build our own instrumentation, our own research
-software, and our own experimental methodology so that every result can be
-traced back to an actual measurement. Scientific rigor, reproducibility,
-and research integrity guide every stage of our work.
+Scientific rigor, reproducibility, and research integrity guide every stage
+of our work.
 
 <br>
 
@@ -91,8 +59,8 @@ and research integrity guide every stage of our work.
 
 <sub>
 © 2026 VASCENIX LLC. All rights reserved. VASCENIX, the VASCENIX logo, and
-associated marks are trademarks of VASCENIX LLC. VASCENIX's research
-methodologies, instrumentation designs, and software are proprietary and
+associated marks are trademarks of VASCENIX LLC. VASCENIX's technology
+and software are proprietary and
 protected intellectual property; no license to use them is granted by this
 profile. VASCENIX is a preclinical-stage research technology company —
 content published here describes ongoing research and development and does
